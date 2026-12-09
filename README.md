@@ -20,9 +20,8 @@ Each release lists the SHA-256 of every file in `SHA256SUMS.txt`.
 
 ## Installing
 
-**Mac.** Open the .dmg and drag LovLoy Members into Applications. Until the app is signed with Amtel's Apple
-certificate, the first time you open it: Control-click (or right-click) LovLoy Members in Applications, choose
-**Open**, then **Open** again. After that it opens normally.
+**Mac.** Open the .dmg and drag LovLoy Members into Applications, then open it from there. The app is signed by
+Amtel and notarised by Apple, so it opens without a warning.
 
 **Windows.** Run the .exe. If Windows shows "Windows protected your PC", choose **More info**, then **Run anyway**.
 It installs for you only (no administrator needed) and adds LovLoy Members to the Start menu.
